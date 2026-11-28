@@ -6,19 +6,17 @@ export type DatasetPreset = SourceRequest & {
   description: string;
 };
 
-/** Stores known to open, offered so nobody has to find a URL first. */
+/**
+ * Stores known to open and plot, offered so nobody has to find a URL first.
+ * Only stores with many time steps per chunk: one point's series then takes a
+ * few downloads, not one per step.
+ */
 export const DATASET_PRESETS: DatasetPreset[] = [
   {
     label: "FLUXCOM-X-BASE NEE",
     description: "Net ecosystem exchange, hourly, 0.05°, 2001 to 2021",
     url: ZARR_STORE.url,
     variable: ZARR_STORE.defaultVariable,
-  },
-  {
-    label: "ACE2S HiRO v2, 2023",
-    description: "AI climate emulator, 6-hourly, 0.03°, one ensemble member",
-    url: "https://huggingface.co/buckets/allenai/ai2cm-xshield/resolve/hirov2/2026-08-05-global-hirov2-ace2s-2023.zarr",
-    variable: "PRMSL",
   },
   {
     label: "ESDC 8-daily, air temperature",
@@ -55,12 +53,6 @@ export const DATASET_PRESETS: DatasetPreset[] = [
     description: "CMIP6 air temperature, monthly, 2.81° Gaussian grid, 1850 to 2014",
     url: "https://storage.googleapis.com/cmip6/CMIP6/CMIP/CCCma/CanESM5/historical/r1i1p1f1/Amon/tas/gn/v20190429",
     variable: "tas",
-  },
-  {
-    label: "MUR sea surface temperature",
-    description: "Ocean only, daily, 0.01°, 2002 to 2020",
-    url: "https://mur-sst.s3.us-west-2.amazonaws.com/zarr-v1",
-    variable: "analysed_sst",
   },
   {
     label: "NOAA GFS analysis",
