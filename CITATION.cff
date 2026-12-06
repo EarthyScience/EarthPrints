@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use EarthPrints, please cite it as below."
+title: "EarthPrints"
+abstract: >-
+  A browser app that opens public Zarr stores and plots the time series of
+  one map cell as a line and as a fingerprint of hour of day against day of
+  year, with the typical year and each year's difference from it.
+type: software
+authors:
+  - given-names: Anastasiia
+    family-names: Ivanchenko
+  - given-names: Lazaro
+    family-names: Alonso Silva
+    affiliation: "Max Planck Institute for Biogeochemistry, Jena"
+repository-code: "https://github.com/EarthyScience/EarthPrints"
+url: "https://earth-prints.vercel.app"
+license: Apache-2.0
+keywords:
+  - zarr
+  - climate data
+  - visualization
+  - net ecosystem exchange
+  - fingerprint
