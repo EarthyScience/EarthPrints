@@ -37,7 +37,7 @@ CI runs lint, tests and a build on every pull request and comments a Vercel prev
 
 ## Documentation
 
-Update `ARCHITECTURE.md` and `docs/` in the same pull request as the code they describe. A decision that will outlast the pull request (a method, a limit, a default) gets a short note in `docs/`.
+Update `ARCHITECTURE.md` and `knowledge-base/` in the same pull request as the code they describe. A decision that will outlast the pull request (a method, a limit, a default) gets a short note in `knowledge-base/decisions/`.
 
 ## Dependencies
 

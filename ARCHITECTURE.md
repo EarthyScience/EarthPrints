@@ -32,7 +32,7 @@ src/
     constants/         Default store, example stores (datasets.ts), tour and site text
   types/               Shared types (GridSpec, MapSelection)
 scripts/relief-tiles/  Builds the pre-rendered relief tiles
-docs/                  Research notes and decisions
+knowledge-base/        Research notes and decisions
 ```
 
 ## Data flow

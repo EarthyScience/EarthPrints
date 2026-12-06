@@ -4,7 +4,7 @@ Open a public Zarr store in the browser, click a place on the map, and see that 
 
 **Live:** [earth-prints.vercel.app](https://earth-prints.vercel.app)
 
-![The fingerprint of net ecosystem exchange for a cell in Thuringia, 2021](docs/images/fingerprint.png)
+![The fingerprint of net ecosystem exchange for a cell in Thuringia, 2021](knowledge-base/images/fingerprint.png)
 
 ## What it does
 
@@ -51,7 +51,7 @@ The store must allow requests from the browser (CORS). A series that would need 
 - [`ARCHITECTURE.md`](ARCHITECTURE.md): the code map and data flow
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): branches, pull requests and testing
 - [`AGENTS.md`](AGENTS.md): rules for coding agents
-- [`docs/`](docs/): research notes and decisions
+- [`knowledge-base/`](knowledge-base/): research notes and decisions
 
 ## Built with
 

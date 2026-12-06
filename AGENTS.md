@@ -12,7 +12,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 A browser app that opens a public Zarr store and plots the time series of one map cell as a line and as a fingerprint (hour of day against day of year). Live at https://earth-prints.vercel.app.
 
-Read `ARCHITECTURE.md` before changing code: it maps the folders and the data flow. `CONTRIBUTING.md` covers branches and pull requests. Research notes and decisions live in `docs/`.
+Read `ARCHITECTURE.md` before changing code: it maps the folders and the data flow. `CONTRIBUTING.md` covers branches and pull requests. Research notes and decisions live in `knowledge-base/`.
 
 # Commands
 
@@ -62,7 +62,7 @@ Useful files:
 - Commits are authored by the repo owner only. Do NOT add a `Co-Authored-By: Claude` (or any AI assistant) trailer, and do not set the author or committer to an AI identity.
 - Do not commit unless asked. Leave changes in the working tree.
 - One branch and one pull request per change, from an up-to-date `main`. When a pull request has to merge before the next piece of work, wait for the merge before branching again.
-- Update `ARCHITECTURE.md` and `docs/` in the same pull request as the code they describe.
+- Update `ARCHITECTURE.md` and `knowledge-base/` in the same pull request as the code they describe.
 
 # Testing every change
 
