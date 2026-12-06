@@ -1,0 +1,22 @@
+== Tests 1 and 2: event windows
+Hainich 2003 Jun-Aug     tower rank  2/21  z-rms 1.53  anom +0.292  | tile (1600 px): rank 1 in 9%, top 3 in 35%; other years: rank 1 median 2% max 34%, top 3 median 9% max 66%; share of other years at least as high: 0.10 (rank 1), 0.10 (top 3)
+Hainich 2018 Jun-Aug     tower rank  1/21  z-rms 2.17  anom +1.050  | tile (1600 px): rank 1 in 34%, top 3 in 66%; other years: rank 1 median 2% max 18%, top 3 median 9% max 46%; share of other years at least as high: 0.00 (rank 1), 0.00 (top 3)
+Iowa 2012 Jun-Aug        tower rank  1/21  z-rms 2.27  anom -0.350  | tile (1600 px): rank 1 in 60%, top 3 in 87%; other years: rank 1 median 1% max 18%, top 3 median 7% max 45%; share of other years at least as high: 0.00 (rank 1), 0.00 (top 3)
+Amazon 2015 Sep-Nov      tower rank  2/21  z-rms 1.75  anom -0.300  | tile (1533 px): rank 1 in 33%, top 3 in 66%; other years: rank 1 median 2% max 15%, top 3 median 8% max 41%; share of other years at least as high: 0.00 (rank 1), 0.00 (top 3)
+Amazon 2016 Jan-Mar      tower rank  2/21  z-rms 1.67  anom +0.054  | tile (1533 px): rank 1 in 43%, top 3 in 76%; other years: rank 1 median 1% max 27%, top 3 median 6% max 55%; share of other years at least as high: 0.00 (rank 1), 0.00 (top 3)
+Kruger 2015/16 Dec-Feb   tower rank  1/20  z-rms 1.83  anom +0.629  | tile (1600 px): rank 1 in 42%, top 3 in 68%; other years: rank 1 median 1% max 13%, top 3 median 6% max 38%; share of other years at least as high: 0.00 (rank 1), 0.00 (top 3)
+Combined: 6 of 6 in the top 3, p = 0.0000; sum of ranks 9, p = 0.0000
+
+== Test 3: does the most unusual whole year stand out?
+hainich  tower: top years 2001 (4.07, -0.100), 2018 (1.51, +0.259), 2006 (1.48, -0.090); simulated top year median 1.51, 95th 1.79; stands out: True
+         tile: top year stands out in 41% of 1600 pixels; most common top years 2001 (38%), 2018 (10%), 2003 (8%)
+harvard  tower: top years 2015 (1.59, -0.111), 2012 (1.49, -0.009), 2002 (1.39, -0.065); simulated top year median 1.47, 95th 1.73; stands out: False
+         tile: top year stands out in 59% of 1600 pixels; most common top years 2006 (19%), 2012 (14%), 2001 (11%)
+amazon   tower: top years 2016 (1.57, +0.183), 2007 (1.52, -0.142), 2001 (1.51, -0.295); simulated top year median 1.48, 95th 1.76; stands out: False
+         tile: top year stands out in 61% of 1533 pixels; most common top years 2016 (34%), 2001 (25%), 2015 (11%)
+yakutsk  tower: top years 2003 (2.31, +0.216), 2004 (2.23, +0.146), 2002 (1.40, +0.094); simulated top year median 1.72, 95th 2.21; stands out: True
+         tile: top year stands out in 69% of 1600 pixels; most common top years 2021 (16%), 2003 (12%), 2002 (9%)
+kruger   tower: top years 2012 (2.00, -0.051), 2004 (1.70, -0.056), 2010 (1.53, -0.070); simulated top year median 1.71, 95th 2.19; stands out: False
+         tile: top year stands out in 43% of 1600 pixels; most common top years 2012 (30%), 2004 (20%), 2003 (11%)
+iowa     tower: top years 2012 (2.31, +0.158), 2013 (1.45, +0.532), 2001 (1.42, +0.107); simulated top year median 1.55, 95th 1.88; stands out: True
+         tile: top year stands out in 96% of 1600 pixels; most common top years 2012 (84%), 2001 (13%), 2016 (1%)

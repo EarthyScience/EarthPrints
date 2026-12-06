@@ -70,5 +70,9 @@ Test each change before you report it or commit it, not only at the end of a bat
 
 1. Run `npm test`, `npx tsc --noEmit` and `npm run lint` after every change.
 2. For anything a user can see or any change to how data is read, run the app (`npm run dev`) and check the change in a browser on a real store: the default FLUXCOM-X-BASE store, plus a store that exercises the change (for example a kelvin store for temperature units, a failing URL for error copy). The examples in `src/lib/constants/datasets.ts` cover the store types.
-3. For changes to the data layer or to behaviour shared by many stores, also re-run the store testers (one per store type) and compare against an independent read of the data or against `main`.
+3. For changes to the data layer or to behaviour shared by many stores, also run `node scripts/check-stores.mjs` (skill `check-stores`) and compare one cell against an independent read of the data or against `main`.
 4. Say what was tested and how in the report: commands, stores, points and results. Name anything not tested rather than leaving it out.
+
+# Skills
+
+`.agents/skills/` holds the repeatable procedures (`.claude/skills` links to it): `check-stores`, `pr-screenshots` and `pr-description`. Use them instead of writing a one-off browser script or PR layout.

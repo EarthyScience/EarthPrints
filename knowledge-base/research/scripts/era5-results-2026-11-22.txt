@@ -1,0 +1,47 @@
+== Test 1: false alarms (detrended, shuffled years), share of runs 'detected'
+-- years shuffled
+10 years: yearly plain 4.5%, yearly corrected 3.9%, months (BH) 4.1%, cells (BH) 2.4%, difference 4.0%
+15 years: yearly plain 4.5%, yearly corrected 4.0%, months (BH) 3.5%, cells (BH) 1.9%, difference 4.2%
+20 years: yearly plain 5.1%, yearly corrected 4.5%, months (BH) 3.6%, cells (BH) 1.9%, difference 3.5%
+30 years: yearly plain 5.3%, yearly corrected 4.7%, months (BH) 4.2%, cells (BH) 2.5%, difference 3.9%
+40 years: yearly plain 5.0%, yearly corrected 4.2%, months (BH) 4.1%, cells (BH) 2.4%, difference 5.3%
+-- 3-year blocks shuffled
+10 years: yearly plain 5.9%, yearly corrected 5.4%, months (BH) 4.4%, cells (BH) 3.1%, difference 5.0%
+15 years: yearly plain 5.7%, yearly corrected 4.4%, months (BH) 3.5%, cells (BH) 2.2%, difference 4.8%
+20 years: yearly plain 5.5%, yearly corrected 3.9%, months (BH) 3.4%, cells (BH) 2.5%, difference 3.7%
+30 years: yearly plain 5.3%, yearly corrected 3.7%, months (BH) 3.3%, cells (BH) 2.7%, difference 4.4%
+40 years: yearly plain 5.0%, yearly corrected 3.4%, months (BH) 3.5%, cells (BH) 2.6%, difference 4.2%
+
+== Test 2: power on real warming, every window in 1979-2025
+hainich  1979-2025 yearly slope +0.53 K per decade, corrected p 2.2e-07
+harvard  1979-2025 yearly slope +0.32 K per decade, corrected p 2.2e-05
+amazon   1979-2025 yearly slope +0.20 K per decade, corrected p 6.6e-04
+yakutsk  1979-2025 yearly slope +0.50 K per decade, corrected p 1.1e-06
+kruger   1979-2025 yearly slope +0.27 K per decade, corrected p 1.1e-04
+iowa     1979-2025 yearly slope +0.31 K per decade, corrected p 9.1e-03
+10 years (228 windows): yearly plain 8%, yearly corrected 8%, months (BH) 2%, cells (BH) 2%, difference 5%; slope off the long-term one by median 149%
+   yearly corrected by site: hainich 8%, harvard 11%, amazon 11%, yakutsk 11%, kruger 5%, iowa 3%
+15 years (198 windows): yearly plain 11%, yearly corrected 9%, months (BH) 6%, cells (BH) 10%, difference 7%; slope off the long-term one by median 71%
+   yearly corrected by site: hainich 15%, harvard 0%, amazon 12%, yakutsk 12%, kruger 9%, iowa 6%
+20 years (168 windows): yearly plain 23%, yearly corrected 20%, months (BH) 11%, cells (BH) 17%, difference 14%; slope off the long-term one by median 48%
+   yearly corrected by site: hainich 25%, harvard 21%, amazon 18%, yakutsk 32%, kruger 21%, iowa 0%
+30 years (108 windows): yearly plain 56%, yearly corrected 44%, months (BH) 59%, cells (BH) 62%, difference 34%; slope off the long-term one by median 23%
+   yearly corrected by site: hainich 89%, harvard 50%, amazon 11%, yakutsk 72%, kruger 44%, iowa 0%
+40 years (48 windows): yearly plain 92%, yearly corrected 83%, months (BH) 90%, cells (BH) 100%, difference 73%; slope off the long-term one by median 9%
+   yearly corrected by site: hainich 100%, harvard 100%, amazon 100%, yakutsk 100%, kruger 100%, iowa 0%
+
+== Test 3: tiles, yearly corrected test over 1979-2025
+hainich  detected at 100% of 144 points; shuffled years: mean 4.2%, 95th percentile 26%, above 20% in 5.5% of runs
+harvard  detected at 100% of 144 points; shuffled years: mean 4.6%, 95th percentile 36%, above 20% in 6.3% of runs
+amazon   detected at 68% of 144 points; shuffled years: mean 3.6%, 95th percentile 26%, above 20% in 5.6% of runs
+yakutsk  detected at 100% of 144 points; shuffled years: mean 3.9%, 95th percentile 31%, above 20% in 5.5% of runs
+kruger   detected at 100% of 144 points; shuffled years: mean 4.3%, 95th percentile 33%, above 20% in 7.3% of runs
+iowa     detected at 100% of 144 points; shuffled years: mean 4.1%, 95th percentile 27%, above 20% in 5.5% of runs
+
+== Test 4: slope by local solar hour, 1979-2025, K per decade
+hainich  by hour: +0.45 +0.41 +0.42 +0.67 +0.61 +0.65 +0.57 +0.42 (hours 0,3,..,21); day (11-16) minus night (0-5) changes +0.21 K per decade, corrected p 0.00
+harvard  by hour: +0.36 +0.30 +0.20 +0.22 +0.23 +0.34 +0.53 +0.30 (hours 0,3,..,21); day (11-16) minus night (0-5) changes +0.02 K per decade, corrected p 0.63
+amazon   by hour: +0.15 +0.15 +0.22 +0.26 +0.21 +0.22 +0.23 +0.20 (hours 0,3,..,21); day (11-16) minus night (0-5) changes +0.06 K per decade, corrected p 0.01
+yakutsk  by hour: +0.51 +0.47 +0.45 +0.48 +0.49 +0.57 +0.54 +0.53 (hours 0,3,..,21); day (11-16) minus night (0-5) changes +0.08 K per decade, corrected p 0.26
+kruger   by hour: +0.22 +0.24 +0.00 +0.41 +0.16 +0.23 +0.74 +0.12 (hours 0,3,..,21); day (11-16) minus night (0-5) changes +0.00 K per decade, corrected p 0.99
+iowa     by hour: +0.30 +0.29 +0.20 +0.12 +0.30 +0.35 +0.39 +0.40 (hours 0,3,..,21); day (11-16) minus night (0-5) changes +0.11 K per decade, corrected p 0.19

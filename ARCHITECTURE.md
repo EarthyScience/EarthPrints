@@ -32,6 +32,8 @@ src/
     constants/         Default store, example stores (datasets.ts), tour and site text
   types/               Shared types (GridSpec, MapSelection)
 scripts/relief-tiles/  Builds the pre-rendered relief tiles
+scripts/check-stores.mjs, pr-screenshots.mjs, browser/
+                       Browser checks and PR screenshots against the running app
 knowledge-base/        Research notes and decisions
 ```
 

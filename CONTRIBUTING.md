@@ -16,7 +16,7 @@ Read [`ARCHITECTURE.md`](ARCHITECTURE.md) first. Coding agents also follow [`AGE
 - When the next piece of work needs a pull request that is still open, wait for it to merge, then branch from the updated `main`.
 - Delete the branch after the merge.
 
-A pull request description says what changed and why, how it was tested, and anything not tested. Add screenshots for visible changes.
+A pull request description says why the change exists, what was tried, how it was tested and anything not tested; the diff already shows what changed. Add screenshots for visible changes. `.agents/skills/pr-description` and `pr-screenshots` spell out the layout and how to host the images.
 
 ## Testing
 
